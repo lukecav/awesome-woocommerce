@@ -62,6 +62,7 @@ Plugins and code snippets for your [WooCommerce](https://woocommerce.com) store.
 * [Custom Related Products for WooCommerce](https://wordpress.org/plugins/custom-related-products-for-woocommerce/) - Select your own related products instead of pulling them in by category.
 * [Multilingual Comments](https://github.com/Yame-/multilingual-comments) - Shows Multilingual Comments & Reviews.
 * [Quotes for WooCommerce](https://wordpress.org/plugins/quotes-for-woocommerce/) - This plugin allows you to convert your WooCommerce store into a quote only store. It will hide the prices for the products and not take any payment at Checkout. You can then setup prices for the items in the order and send a notification to the Customer.
+* [Packprice Price List & Order Form](https://github.com/renderpress/woocommerce-wholesale-price-list) - Generate a wholesale PDF price list and a self-checking Excel order form from your WooCommerce catalog (free up to 200 products; GitHub release, not on wordpress.org yet).
 * [WooCommerce Digital Checkout](https://github.com/kenanfallon/woocommerce-digital-checkout) - Hide Billing and Shipping Checkout Fields For Virtual/Download Products.
 * [WooCommerce Checkout For Digital Goods](https://wordpress.org/plugins/woo-checkout-for-digital-goods/) - This plugin will remove billing address fields for downloadable and virtual products.
 * [Flexible Checkout Fields for WooCommerce](https://wordpress.org/plugins/flexible-checkout-fields/) - Manage your WooCommerce checkout fields. Change order, labels, placeholders and add new fields.
