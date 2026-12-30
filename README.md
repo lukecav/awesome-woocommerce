@@ -33,6 +33,7 @@ Plugins and code snippets for your [WooCommerce](https://woocommerce.com) store.
 * [Empty Cart Button for WooCommerce](https://wordpress.org/plugins/woo-empty-cart-button/) - This plugin is for use to empty whole cart using single click from cart.
 * [Delete Expired Transients](https://wordpress.org/plugins/delete-expired-transients/) - Delete old, expired transients from WordPress wp_options table.
 * [Display Order Details](https://wordpress.org/plugins/display-order-details/) - This plugin displays the list of items in an order in the WooCommerce->Orders page.
+* [WareRushAI for WooCommerce](https://warerushai.com) - Real-time multi-warehouse stock synchronization, mobile barcode pick/pack WMS, and 60+ European courier label automation for WooCommerce stores.
 * [WooCommerce External Product Embed](https://github.com/WPprodigy/woocommerce-external-product-embed) - Provides a shortcode to embed products from another store.
 * [WooCommerce Product Fees](https://wordpress.org/plugins/woocommerce-product-fees/) - Add additional fees at checkout based on products that are in the cart.
 * [Bulk Delete](https://wordpress.org/plugins/bulk-delete/) - Bulk delete users and posts from selected categories, tags, post types, custom taxonomies or by post status like drafts, scheduled posts, revisions etc.
