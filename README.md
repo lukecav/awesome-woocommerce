@@ -31,6 +31,7 @@ Plugins and code snippets for your [WooCommerce](https://woocommerce.com) store.
 * [WPE Ecommerce Toolkit for WooCommerce](https://github.com/NickBWagner/wpe-wc-toolbox) - A toolbox of performance tweaks and reporting extensions for WooCommerce.
 * [WooCommerce Continue Shopping](https://wordpress.org/plugins/continue-shopping-for-woocommerce/) - Provides the ability to choose where the 'Continue Shopping' button on the WooCommerce Checkout takes you.
 * [Empty Cart Button for WooCommerce](https://wordpress.org/plugins/woo-empty-cart-button/) - This plugin is for use to empty whole cart using single click from cart.
+* [SuperBot AI Chatbot & Live Chat](https://wordpress.org/plugins/superbot/) - Add an AI support chatbot and live chat to WooCommerce with product-catalog answers, order-status lookup (order number + billing email), and 35 widget languages. Free for 200 conversations/month ([site](https://superbotapp.ai/ai-chatbot-for/wordpress)).
 * [Delete Expired Transients](https://wordpress.org/plugins/delete-expired-transients/) - Delete old, expired transients from WordPress wp_options table.
 * [Display Order Details](https://wordpress.org/plugins/display-order-details/) - This plugin displays the list of items in an order in the WooCommerce->Orders page.
 * [WooCommerce External Product Embed](https://github.com/WPprodigy/woocommerce-external-product-embed) - Provides a shortcode to embed products from another store.
